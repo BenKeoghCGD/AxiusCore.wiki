@@ -9,3 +9,9 @@ As default, you MUST understand intermediate/advanced Java and coding practices 
 Plugins developed using the core MUST include the core jar as a library in some capacity, AS WELL AS the current Spigot API. The Spigot API is crucial for the Core to work correctly, yet the core overrides some functionality.
 
 Plugins developed using the core DO NOT extend JavaPlugin at any point in time.
+
+## Updates to the Wiki
+Any updates to the wiki would be greatly appreciated in any capacity. I understand my explanations may not be the best, dare to do better? message Benny K#0001 on discord and let me know!
+
+## Contributions to the Core
+if this is a project that interests you,
