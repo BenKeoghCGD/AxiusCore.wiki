@@ -2,14 +2,34 @@
 Navigate to the [AxiusCore spigot page](https://www.spigotmc.org/resources/axiuscore.102852/), or the [releases page on GitHub](https://github.com/BenKeoghCGD/AxiusCore/releases), and download the latest stable build of AxiusCore.
 The core will be downloaded as a `.jar` file, and must be placed in the `plugins` folder of your server.
 
-### Adding to IntelliJ
-The plugin should be added to your projects libraries, by selecting `FILE > PROJECT STRUCTURE` and navigating to `LIBRARIES`.
+### Maven Repository
+If you wish to use AxiusCore as the base of your plugin, add my maven repository to your project;
 
-From here, select the `+` at the top of the dialogue box, and locate your AxiusCore build.
+```xml
+<repositories>
+    <!-- This adds the AxiusCore Maven repository to the build -->
+    <repository>
+        <id>AxiusCore</id>
+        <url>http://api.benkeoghcgd.co.uk/maven2/</url>
+    </repository>
+</repositories>
 
-### Adding to Eclipse
-We don't use Eclipse unfortunately! Luckily for you, though, Spigot has a [wiki page](https://www.spigotmc.org/wiki/creating-a-blank-spigot-plugin-in-eclipse/) dedicated to the first steps of plugin development; the process is the same, add both the latest Spigot API build
-along-side your download of AxiusCore.
+<!-- ... -->
+
+<dependencies>
+<!-- This adds the AxiusCore artifact to the build -->
+    <dependency>
+        <groupId>uk.co.benkeoghcgd.api</groupId>
+        <artifactId>AxiusCore</artifactId>
+        <version>${project.version}</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+
+### Non-Maven
+What are you doing! Maven is a really useful resource for us developers :)
+Now you've been told, you'll either convert your project to Maven pronto or add the AxiusCore plugin as a library in your IDE
 
 ### Prerequisites
 Make sure you're using `Java 17` and load your server as usual. Check console for any errors before developing with the downloaded build.
