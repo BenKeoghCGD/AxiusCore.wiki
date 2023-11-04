@@ -11,7 +11,7 @@ Plugins developed using the core MUST include the core jar as a library in some 
 Plugins developed using the core DO NOT extend JavaPlugin at any point in time.
 
 ## Updates to the Wiki
-Any updates to the wiki would be greatly appreciated in any capacity. I understand my explanations may not be the best, dare to do better? message Benny K#0001 on discord and let me know!
+Any updates to the wiki would be greatly appreciated in any capacity. I understand my explanations may not be the best, dare to do better? message BenKeoghCGD on discord and let me know!
 
 ## Contributions to the Core
-if this is a project that interests you,
+If this is a project that interests you, contributions are always welcome! Send a push request accompanied by a comprehensive list of changes made to the DEVELOPMENT branch

@@ -10,7 +10,7 @@ If you wish to use AxiusCore as the base of your plugin, add my maven repository
     <!-- This adds the AxiusCore Maven repository to the build -->
     <repository>
         <id>AxiusCore</id>
-        <url>http://api.benkeoghcgd.co.uk/maven2/</url>
+        <url>https://maven.benkeoghcgd.co.uk/</url>
     </repository>
 </repositories>
 
@@ -21,11 +21,13 @@ If you wish to use AxiusCore as the base of your plugin, add my maven repository
     <dependency>
         <groupId>uk.co.benkeoghcgd.api</groupId>
         <artifactId>AxiusCore</artifactId>
-        <version>${project.version}</version>
+        <version>latest</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
+
+The most up-to-date repository and dependency data can be found on the [benkeoghcgd maven homepage](https://maven.benkeoghcgd.co.uk/).
 
 ### Non-Maven
 What are you doing! Maven is a really useful resource for us developers :)

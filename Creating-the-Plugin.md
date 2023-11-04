@@ -4,7 +4,7 @@ The first steps as normal would be to implement a plugin.yml, such as this:
 name: ExamplePlugin
 main: uk.co.benkeoghcgd.api.ExamplePlugin.ExampleMain
 version: 1.0.0
-api-version: 1.18
+api-version: 1.20
 author: You!
 ```
 
